@@ -1,0 +1,5 @@
+numpy>=1.26
+matplotlib>=3.8
+Pillow>=10.0
+# Also requires a Noto Devanagari font on the system
+# (fonts-noto-core on Debian/Ubuntu) or DEVANAGARI_FONT_DIR set.
